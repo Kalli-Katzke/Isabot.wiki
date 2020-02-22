@@ -1,7 +1,7 @@
-**Implemented:**
+# **Implemented:**
 None
-**In development:**
+# **In development:**
 Daily announcements at 8am EST
-**Planned:**
+# **Planned:**
 Holiday announcements
 Topic of the day
